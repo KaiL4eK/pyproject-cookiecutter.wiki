@@ -149,9 +149,9 @@ serve:
 - repo: local
   hooks:
     - id: ruff
-      name: ruff (uvx)
+      name: ruff
       language: system
-      entry: uvx ruff@latest check
+      entry: uv run ruff check
       files: \.py$
 ```
 
