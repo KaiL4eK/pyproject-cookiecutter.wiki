@@ -202,10 +202,6 @@ serve:
 * Авто-миграция `migrate-to-uv`. ([Stack Overflow][3], [GitHub][4])
 * pre-commit + `uv` (официальные хуки и ускорение через pre-commit-uv). ([Astral Docs][13], [PyPI][15])
 
----
-
-Если хотите, могу пробежаться по вашему `pyproject.toml`/Makefile/`.pre-commit-config.yaml` и подготовить PR с конкретными изменениями.
-
 [1]: https://docs.astral.sh/uv/concepts/projects/dependencies/?utm_source=chatgpt.com "Managing dependencies | uv - Astral Docs"
 [2]: https://docs.astral.sh/uv/concepts/indexes/?utm_source=chatgpt.com "Package indexes | uv - Astral Docs"
 [3]: https://stackoverflow.com/questions/79118841/how-can-i-migrate-from-poetry-to-uv-package-manager?utm_source=chatgpt.com "How can I migrate from Poetry to UV package manager?"
